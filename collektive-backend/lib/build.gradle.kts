@@ -1,5 +1,5 @@
 plugins {
-    kotlin("multiplatform") version "2.4.21"
+    kotlin("multiplatform") version "2.5.0"
     id("it.unibo.collektive.collektive-plugin") version "29.0.0"
     id("com.squareup.wire") version "7.2.2"
 }
